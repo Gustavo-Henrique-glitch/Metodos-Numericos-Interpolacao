@@ -122,7 +122,7 @@ Neste projeto, os métodos são aplicados ao **cenário social brasileiro**, per
 ![Interpolação de Lagrange](imagens/lagrange.png)
 
 ## 🟠 Interpolação por Diferenças Finitas  
-![Interpolação por Diferenças Finitas](imagens/diferencas_finitas.jpeg)
+![Interpolação por Diferenças Finitas](imagens/diferencas_finitas.png)
 
 # 🧠 Estrutura do Código
 
