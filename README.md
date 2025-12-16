@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧮 Métodos Numéricos  
+#  Métodos Numéricos  
 ## Interpolação de Lagrange e Diferenças Finitas  
 ### Aplicação à Taxa de Analfabetismo no Brasil (IBGE)
 
@@ -10,7 +10,7 @@
 
 ---
 
-# 📘 Descrição Geral
+#  Descrição Geral
 
 Este repositório apresenta um estudo completo sobre **Interpolação Polinomial**, aplicando os métodos de **Lagrange** e **Diferenças Finitas** aos dados reais do **IBGE** relacionados à taxa de analfabetismo de pessoas acima de 15 anos no Brasil entre 1940 e 1980.
 
@@ -25,7 +25,7 @@ O projeto inclui:
 
 ---
 
-# 📊 Dados Utilizados
+#  Dados Utilizados
 
 | Ano | Taxa |
 |-----|------|
@@ -39,9 +39,9 @@ Os dados permitem construir um polinômio interpolador de **grau 4**.
 
 ---
 
-# 🧮 Métodos Numéricos
+#  Métodos Numéricos
 
-## 🔵 1. Interpolação de Lagrange
+##  1. Interpolação de Lagrange
 
 O polinômio interpolador é:
 
@@ -63,7 +63,7 @@ $$
 
 ---
 
-## 🟠 2. Interpolação por Diferenças Finitas
+##  2. Interpolação por Diferenças Finitas
 
 Usa uma **tabela de diferenças sucessivas**:
 
@@ -94,7 +94,7 @@ $$
 
 ---
 
-# 🌍 Aplicações na Vida Real
+#  Aplicações na Vida Real
 
 ### ✔ Engenharia
 - Análise de vibrações  
@@ -114,19 +114,19 @@ Neste projeto, os métodos são aplicados ao **cenário social brasileiro**, per
 
 ---
 
-# 🖼 Gráficos Gerados
+#  Gráficos Gerados
 
 ---
 
-## 🔵 Interpolação de Lagrange  
+##  Interpolação de Lagrange  
 ![Interpolação de Lagrange](imagens/lagrange.png)
 
-## 🟠 Interpolação por Diferenças Finitas  
+##  Interpolação por Diferenças Finitas  
 ![Interpolação por Diferenças Finitas](imagens/diferencas_finitas.png)
 
-# 🧠 Estrutura do Código
+#  Estrutura do Código
 
-## 📁 `CalcularPonto.py`
+##  `CalcularPonto.py`
 
 Arquivo principal para cálculo direto de pontos via terminal.
 
@@ -143,7 +143,7 @@ O cálculo usa o polinômio final simplificado:
 (2608872437 / 120000) * x -
 (2131490013 / 200)
 ```
-## 📁 `projeto_métodos_numericos.py`
+##  `projeto_métodos_numericos.py`
 
 Este arquivo é responsável por:
 
@@ -153,7 +153,7 @@ Este arquivo é responsável por:
 - Destacar o ponto interpolado P(1955)  
 - Mostrar que ambos os métodos produzem o mesmo polinômio final  
 
-### 🔢 Polinômio final obtido (grau 4)
+###  Polinômio final obtido (grau 4)
 
 O mesmo polinômio é utilizado tanto no método de Lagrange quanto no método das Diferenças Finitas:
 
